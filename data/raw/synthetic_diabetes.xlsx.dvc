@@ -1,0 +1,5 @@
+outs:
+- md5: 2f74ab9e132863e921b70198c0a12683
+  size: 397412
+  hash: md5
+  path: synthetic_diabetes.xlsx
