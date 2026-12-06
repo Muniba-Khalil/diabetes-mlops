@@ -1,0 +1,5 @@
+outs:
+- md5: 19a38ec4a53b609b161761f5c5b66a9b
+  size: 151403
+  hash: md5
+  path: support_vector_machine.pkl
