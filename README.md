@@ -101,6 +101,14 @@ DVC was used to track:
 - SMOTE-balanced training dataset
 - Three trained classification models
 
-## 9. Conclusion
+## 9. Assignment Report and Evidence
+
+The repository also includes the complete Assignment 1 report in PDF format:
+
+Muniba_Khalil_04162313016_Assignment_1_Report.pdf
+
+The PDF contains screenshots documenting the project implementation, data preprocessing, model training, evaluation results, and other relevant assignment work. It serves as visual evidence of the completed tasks.
+
+## 10. Conclusion
 
 The project demonstrates diabetes classification using three Scikit-learn algorithms, data preprocessing with Min-Max scaling and SMOTE, model evaluation using accuracy, precision and recall, and version control using Git and DVC.
